@@ -1,0 +1,17 @@
+# msmtp config for optional X-ARF abuse-report mail (mounted at /etc/msmtprc).
+# Copy to `msmtprc`, fill in your SMTP relay + credentials, and set
+# ABUSE_ENABLED=true. The real `msmtprc` is gitignored (it holds a password).
+defaults
+auth           on
+tls            on
+tls_certcheck  off
+tls_starttls   off
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+logfile        /dev/stdout
+
+account        default
+host           smtp.example.com
+port           465
+from           abuse@example.com
+user           <smtp-user>
+password       <smtp-password>

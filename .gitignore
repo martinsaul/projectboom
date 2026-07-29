@@ -1,0 +1,10 @@
+# Gzip bomb payloads — large binaries, generate locally (see bombs/generate.sh)
+boomgate-http/bombs/*.gz
+
+# Secrets / local config
+.env
+msmtprc
+
+# Go build output
+/boomgate-http/boomgate-http
+/boomgate-ssh/boomgate-ssh
